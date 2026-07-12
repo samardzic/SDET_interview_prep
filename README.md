@@ -1,2 +1,4 @@
-# SDET_interview_prep
-Questions, coding chalanges etc for preparation for SDET position
+# Documents collection
+
+- Various documents, notes, configs and HowTo's on different topics and domains.
+
